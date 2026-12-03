@@ -1,5 +1,5 @@
 # EX No.4.1. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:03-12-2026
 
 ## AIM
 To create the solid model from given drawing and section the solid model
@@ -11,36 +11,19 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825274-c6a8d3ee-fb19-4641-b915-8d2e000c40a8.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825282-0d3de4b8-b6d9-446a-ae2a-461955057399.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825301-194365b4-69d2-42ad-8545-a68d3ca1f442.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198825314-b90f6aba-da26-4f0d-8d61-a03e8ad0d765.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198825328-205fac21-1322-4d67-894b-6fd92e454e26.png)
-
-8.Use revolve option to convert 2D to 3D.
-
-![image](https://user-images.githubusercontent.com/113594316/198825337-455049de-f053-48b8-9dd0-ebeb189c0dde.png)
+1. Draw the center circle (50 mm) and two side circles (30 mm) with small 12 mm holes.
+2. Connect the outer circles with tangent lines to make the flat base plate.
+3. Pull the base plate up into 3D and add the middle cylinder part on top.
+4. Put a flat cutting plane across the 3D part where you want to slice.
+5. Cut the 3D shape on that plane so you can see the inside section.
 
 ## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198825351-b514a4e7-06af-4ee0-8197-e8267749f8a8.png)
+<img width="762" height="598" alt="image" src="https://github.com/user-attachments/assets/c3a23d2f-7ec9-426b-bcf2-68c7561af040" />
+<img width="788" height="482" alt="image" src="https://github.com/user-attachments/assets/ddfefeb4-13fa-4f83-b2df-caedb7a928c5" />
 
 ## OUTPUT:
+<img width="675" height="562" alt="image" src="https://github.com/user-attachments/assets/05c18087-d29c-407e-96a6-3377fa23a702" />
+<img width="998" height="702" alt="Screenshot 2026-12-03 193215" src="https://github.com/user-attachments/assets/659395cf-7fe8-4d34-bf62-94029530bd2d" />
 
 ## RESULT:
 
